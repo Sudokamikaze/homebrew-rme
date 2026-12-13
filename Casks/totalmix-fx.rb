@@ -1,8 +1,8 @@
 cask "totalmix-fx" do
-  version "2.03"
+  version "2.10"
 
   url "https://rme-audio.de/downloads/tmfx_#{version.no_dots}_1991_mac.zip"
-  sha256 "c1a790ab902f76afd85bd37fa63ae0bdd86bb6554100c696ac0a401edd926dc1"
+  sha256 "5cf2e865fbb34a2ba8afa47cacc8d90d94a136abe38fab18781ad5a7111b4a38"
 
   name "RME TotalMix FX"
   desc "RME audio mixer for RME audio interfaces"

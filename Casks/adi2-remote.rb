@@ -1,8 +1,8 @@
 cask "adi2-remote" do
-  version "2.1"
+  version "2.2"
 
   url "https://www.rme-audio.de/downloads/adi2remote_mac.zip"
-  sha256 "395db7063d41a63c243aeaa726c9bb34a4ebb23bcd03f89402ce2d2e137a6f88"
+  sha256 "ba87eb82cd8f52aa019a75fbf5c7a4c8650149795e9b2645a00f6334e75e5c95"
 
   name "RME ADI2 series Remote"
   desc "RME ADI2 remote control application"

@@ -1,8 +1,8 @@
 cask "fireface-driverkit-driver" do
-  version "4.30"
+  version "4.34"
 
   url "https://rme-audio.de/downloads/driver_usbdk_mac_#{version.no_dots}.zip"
-  sha256 "90b9e2dee606cf208683e034998112da5cfca5430b4f558f6ed6076c4ef52dca"
+  sha256 "b1a355751cc49979772be6a29751e4ac41e01f0b68128edbcbe625a725e83fdf"
 
   name "RME FireFace DriverKit Driver"
   desc "RME DriverKit based driver for Babyface Pro, Babyface Pro FS, Digiface AES, Digiface AVB, Digiface Dante, Digiface Ravenna, Digiface USB, Fireface 802 FS, Fireface 802 FS AE, Fireface UCX II, Fireface UFX II, Fireface UFX III, Fireface UFX+, MADIface Pro, MADIface USB, MADIface XT, MADIface XT II, USB.IO"
